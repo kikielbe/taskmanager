@@ -1,5 +1,7 @@
 # 📋 Task Manager — Panduan Instalasi
 
+Pakai SSH untuk PUSH kek gitHub
+
 Aplikasi Task Management berbasis SPA (Single Page Application) dengan PHP + MySQL.
 
 ---
